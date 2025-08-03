@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>Stargate Interface Avançada</title>
+<!-- Nova versão do projeto maquina do tempo dia 03/08/2025 -->
+  <link rel="stylesheet" href="style.css"/>
+  <script src="https://cdn.jsdelivr.net/npm/tsparticles@2.11.1/tsparticles.bundle.min.js"></script>
+
+  <!-- Sons -->
+  <audio id="beep" src="assets/audio/beep.mp3" preload="auto"></audio>
+  <audio id="activation" src="assets/audio/activation.mp3" preload="auto"></audio>
+  <audio id="portal-hum" src="assets/audio/portal.mp3" loop preload="auto"></audio>
+</head>
+<body>
+
+  <!-- Fundo animado -->
+  <div id="tsparticles"></div>
+
+  <!-- Portal visual -->
+  <div class="platform-container">
+    <div class="portal-core">
+      <div class="glow-circle"></div>
+      <img src="assets/maquina.jpg" class="portal-view" id="portalView" alt="Portal fechado" />
+    </div>
+    <div class="ramps">
+      <div class="ramp ramp-left"></div>
+      <div class="ramp ramp-right"></div>
+    </div>
+  </div>
+
+  <!-- Painel de Controle -->
+  <div class="hud-panel">
+    <h1>🌌 Painel de Controle</h1>
+    <input type="text" id="destinationInput" placeholder="Insira coordenadas (Alpha-07-1995)" autocomplete="off" />
+    <button id="activateBtn">Ativar Portal</button>
+    
+  <!-- NOVO botão do projeto -->
+  <button id="verProjetoBtn">Ver Projeto da Máquina do Tempo</button>
+  </div>
+
+  <!-- Tela do Outro Lado -->
+  <div id="otherSideScreen" class="hidden">
+    <img src="assets/passado.jpg" alt="Outro lado do portal" />
+    <button id="closeOtherSide">Fechar Portal</button>
+  </div>
+
+  <!-- NOVA Tela do Projeto da Máquina do Tempo -->
+  <div id="projetoMaquina" class="hidden">
+  <h2>🛠️ Projeto da Máquina do Tempo</h2>
+
+  <p><strong>Materiais necessários:</strong></p>
+  <ul>
+    <li>1x Núcleo Quântico de Fase</li>
+    <li>3x Bobinas de Túnel Espacial</li>
+    <li>2x Estabilizadores de Plasma</li>
+    <li>4x Chips Temporais 7D</li>
+    <li>1x Estrutura de Titânio Modular</li>
+  </ul>
+
+  <p><strong>💰 Custo estimado:</strong> R$ 2.500.000,00</p>
+  <p><strong>⏳ Tempo de construção:</strong> Cerca de 2 anos com equipe especializada</p>
+
+  <p><strong>👨‍🔬 Equipe de Especialistas Necessária:</strong></p>
+  <ul>
+    <li>🧠 Físico Teórico – Especialista em Relatividade e Física Quântica</li>
+    <li>⚛️ Engenheiro Quântico – Manipulação de estados quânticos e matéria exótica</li>
+    <li>☢️ Engenheiro Nuclear – Fonte de energia de alta potência</li>
+    <li>🤖 Engenheiro Mecatrônico – Estrutura física e automação</li>
+    <li>💻 Engenheiro de Software – Controle do sistema e navegação temporal</li>
+    <li>🧬 Cientista de Materiais – Desenvolvimento de ligas resistentes</li>
+    <li>🚀 Engenheiro Espacial – Projeto estrutural para ambientes extremos</li>
+    <li>📐 Matemático Aplicado – Cálculos de trajetórias no espaço-tempo</li>
+    <li>🛡️ Especialista em Segurança Temporal – Prevenção de paradoxos</li>
+  </ul>
+
+  <br/><br/>
+  <button id="voltarBtn">Voltar</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
